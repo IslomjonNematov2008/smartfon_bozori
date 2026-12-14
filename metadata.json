@@ -1,0 +1,6 @@
+{
+  "name": "TexnoBozor — Online Telefon Bozori",
+  "description": "Zamonaviy 3D interaktiv smartfonlar katalogi, aniq texnik xususiyatlar va tezkor buyurtma berish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
